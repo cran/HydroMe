@@ -21,7 +21,10 @@ This is part of world dataset of measured water retention characteristics. It co
 The data is grouped according to samples from each country from where the data were collected. In addition, it also contains surface bulk density (BD) for each sample. The whole dataset can be obtained from www.isric.org
 }
 \source{
-  \url{https://www.isric.org/}
+  \url{https://isric.org/explore/wosis/}
+}
+\references{
+Batjes, N. H., Ribeiro, E. & van Oostrum, A. Standardised soil profile data to support global mapping and modelling (WoSIS snapshot 2019). Earth Syst. Sci. Data 12, 299–320 (2020).
 }
 \examples{
 data(isric)

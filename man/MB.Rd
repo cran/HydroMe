@@ -44,7 +44,7 @@ Warnings: Choice of starting values for SSMB function parameter estimation needs
 \examples{
 ##Attach sample data (isric data) from the package
 data(isric)
-library(minpack.lm)
+require("minpack.lm")
 pf <- subset(isric, Sample=="Italy5")
 mb.ns=nlsLM(y~MB(x,thr,ths,alp),data=pf, control=nls.lm.control(maxiter=200),
             start=c(thr=Dstart(pf)[1],ths=Dstart(pf)[2], alp=Dstart(pf)[3]))

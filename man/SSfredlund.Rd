@@ -49,10 +49,9 @@ Christian Thine Omuto
 ## Attach sample data (isric data) from the package
 data(isric)
 pf <- subset(isric, Sample=="Benin2")
-library(minpack.lm)
-suppressWarnings(
+require("minpack.lm")
 fredlund.ns <- nlsLM(y ~ SSfredlund(x,thr,ths,alp,nscal,mscal), data=pf,
-                     control = nls.lm.control(maxiter=200)))
+                     control = nls.lm.control(maxiter=200,options(warn=-1)))
 coef(fredlund.ns)
 plot(fitted(fredlund.ns)~pf$y)
 }

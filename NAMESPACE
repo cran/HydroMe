@@ -1,2 +1,2 @@
 exportPattern("^[[:alpha:]]+")
-importFrom("stats", "coef", "dnorm", "lm", "pnorm")
+importFrom(stats, "coef", "lm", "dnorm", "pnorm")

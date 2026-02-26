@@ -37,7 +37,7 @@ Christian Thine Omuto
 }
 \examples{
 data(infilt)
-library(nlme)
+require("nlme")
 philip.nis <- nlsList(log(Rate) ~ SSphilip(Time,fc,S) | PlotNo, data=infilt)
 coef(philip.nis)
 }

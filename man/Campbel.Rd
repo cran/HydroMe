@@ -45,7 +45,7 @@ Warnings: Choice of starting values for Campbel function parameter estimation ne
 \examples{
 data(isric)
 pf <- subset(isric, Sample=="Nicaragua38")
-library(minpack.lm)
+require("minpack.lm")
 campbel.ns <- nlsLM(y ~ Campbel(x,ths,alp,nscal), data=pf,
                   control = nls.lm.control(maxiter=200),
                   start = c(ths = Dstart(pf)[2],

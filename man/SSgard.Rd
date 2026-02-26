@@ -43,8 +43,8 @@ Christian Thine Omuto
 \examples{
 data(isric)
 isric1 <- isric[1:32,]
-library(nlme)
-library(minpack.lm)
+require("nlme")
+require("minpack.lm")
 gardner <- nlsLM(y ~ SSgard(x,thr,ths,alp,nscal), isric1)
 gardner
 gard <- nlsList(y ~ SSgard(x,thr,ths,alp,scal) | Sample, isric1)

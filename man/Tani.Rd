@@ -42,7 +42,7 @@ Christian Thine Omuto
 \examples{
 data(isric)
 pf <- subset(isric, Sample=="Italy4")
-library(minpack.lm)
+require("minpack.lm")
 tani.ns <- nlsLM(y ~ Tani(x,thr,ths,alp), data = pf,
                  control = nls.lm.control(maxiter=200),
                  start = c(thr=Dstart(pf)[1],ths=Dstart(pf)[2], alp=Dstart(pf)[3]))

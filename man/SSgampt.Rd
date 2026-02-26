@@ -39,7 +39,7 @@ Christian Thine Omuto
 \examples{
 ## Load the data
 data(infilt)
-library(minpack.lm)
+require("minpack.lm")
 gamp.ns <- nlsLM(Cumrate ~ SSgampt(Rate,ks,A), infilt)
 summary(gamp.ns)
 }

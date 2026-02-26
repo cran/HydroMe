@@ -43,11 +43,10 @@ Christian Thine Omuto
 }
 \examples{
 data(isric)
-library(minpack.lm)
-suppressWarnings(
+require("minpack.lm")
 kosugi.ns <- nlsLM(y ~ SSkosugi(x,thr,ths,alp,nscal),
                    data = subset(isric, Sample=="Benin2"),
-                   control = nls.lm.control(maxiter=200)))
+                   control = nls.lm.control(maxiter=200,options(warn=-1)))
 summary(kosugi.ns)
 }
 \keyword{ models }
